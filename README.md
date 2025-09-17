@@ -1,4 +1,4 @@
-# vex
+# vaultex
 
 CLI tool for exporting, importing and auditing HashiCorp Vault secrets, policies and auth methods
 
@@ -12,5 +12,13 @@ cd vaultex
 make install
 ```
 
-To check the code or commit message locally, use
+or for MacOS use:
+
+```bash
+brew install pre-commit
+pre-commit --version
+pre-commit install --install-hooks
+```
+
+To check the code or commit message locally, use:
 `pre-commit run --all-files`
