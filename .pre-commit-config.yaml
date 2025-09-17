@@ -1,0 +1,8 @@
+repos:
+- repo: local
+  hooks:
+  - id: allow-only-ascii
+    name: Allow only ASCII characters in code
+    entry: bash -c 'if grep -rIn "[^[:print:][:space:]]" --exclude-dir=.git --exclude-dir=.github .; then echo "Non-ASCII characters found"; exit 1; fi'
+    language: system
+    stages: [pre-commit]
